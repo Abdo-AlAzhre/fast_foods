@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="bamia_in_the_oven_title">طاجن بامية</string>
+<string name="botato_in_oven_title">بطاطس مهروسة بالخضار</string>
+<string name="pizza_tako_title">بيتزا تاكو</string>
+<string name="chicken_with_vegetables_title">صدور دجاج بالخضار سهل وسريع</string>
+<string name="grilled_lage_title">فخذ لحم الضأن المشوي</string>
+<string name="asudi_chichen_kabsa_title">كبسة الدجاج على الطريقة السعودية</string>
+<string name="molokhia_title">الملوخية المصرية</string>
+<string name="meet_kapsa_title">طريقة عمل كبسة لحم</string>
+<string name="pasta_mozzarella_title">المعكرونة بالبشاميل والموزاريلا</string>
+<string name="fatta_title">فتة</string>
+<string name="eggs_dish_title">عجة صحية بالخضروات</string>
+<string name="foul_tahini_title">فول بالدقة والطحينة للفطور</string>
+<string name="omelette_veggie_title">عجة البيض بالفرن للفطور</string>
+<string name="fish_rice_title">السمك المقلي مع الأرز</string>
+<string name="fish_tray_title">طريقة عمل سمك بلطي بالفرن</string>
+<string name="seafood_tagine_title">طريقة عمل طاجن السبيط والجمبري</string>
+<string name="pasta_tuna_shrimp_title">سلطة المكرونة بالتونة والجمبري</string>
+<string name="rice_shrimp_title">طاجن الجمبري مع الأرز والأعشاب</string>
+<string name="saj_meat_pizza_title">بيتزا بخبز الصاج</string>
+<string name="chicken_mortadella_pizza_title">سوبريم بيتزا</string>
+<string name="salami_pizza_title">بيتزا ستاليون الإيطالية</string>
+<string name="pepperoni_pizza_title">أسرع بيتزا بدون خميرة</string>
+<string name="minced_meat_pizza_title">طريقة عمل بيتزا باللحمة والزيتون الأسود</string>
+</resources>
